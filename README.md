@@ -7,3 +7,9 @@ Run it with:
 ```bash
 node index.js
 ```
+
+Run the tests with:
+
+```bash
+node test.js
+```

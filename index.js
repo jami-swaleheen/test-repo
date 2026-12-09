@@ -5,6 +5,13 @@ function greet(name) {
   return `Hello, ${name}!`;
 }
 
-console.log(greet("world"));
+function add(a, b) {
+  return a + b;
+}
 
-module.exports = { greet };
+if (require.main === module) {
+  console.log(greet("world"));
+  console.log(`2 + 3 = ${add(2, 3)}`);
+}
+
+module.exports = { greet, add };
